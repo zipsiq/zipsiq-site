@@ -115,7 +115,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const d = new Date(), ref = "ZQ-" + d.toISOString().slice(2, 10).replace(/-/g, "") + "-" + Math.random().toString(36).slice(2, 6).toUpperCase();
     const ed = p.ed === "premium" ? "Premium" : "Standard";
     const fields = {
-      subject: `PAID order ${ref}: ${TYPES[p.t]}, ${ed}, ${p.n} ZIPs (${g("org") || g("name")})`, from_name: "ZipsIQ website",
+      subject: `New order ${ref}: ${TYPES[p.t]}, ${ed}, ${p.n} ZIP${p.n > 1 ? "s" : ""} (${g("org") || g("name")})`, from_name: "ZipsIQ website",
       "Order reference": ref, Report: TYPES[p.t], Edition: ed, Package: p.n + " ZIP code(s)", "ZIP codes": z.join(", "),
       Price: p.reg !== p.now ? `$${p.now} (${(window.ZPRICE_LBL || "price").toLowerCase()}; regular $${p.reg})` : `$${p.now}`, "Agency / organization": g("org"), "Name on report": g("onreport") || g("org"),
       "Contact name": g("name"), email: g("email"), Phone: g("phone"), "Medicare provider number (CCN)": g("mcn"), Notes: g("notes"),
@@ -124,8 +124,20 @@ document.addEventListener("DOMContentLoaded", () => {
     const pay = payLink(p), done = document.querySelector(".done");
     try { sessionStorage.setItem("zq_order", JSON.stringify({ ref, report: TYPES[p.t], ed, n: p.n, zips: z.join(", "), price: p.now, email: g("email") })); } catch (e) {}
     if (pay) {
-      // Nothing is sent yet: the order is kept in this browser and sent to us from the thank-you page, after payment.
-      try { localStorage.setItem("zq_pending", JSON.stringify({ at: Date.now(), fields })); } catch (e) {}
+      // Send the order to us now, before checkout, so the ZIP codes reach us even if the buyer never returns from Square.
+      // Square's own payment email confirms the payment; match the two by email and amount.
+      fields.Payment = `Sent to Square checkout for $${p.now}. Start work only after Square's payment email for this amount and email arrives.`;
+      let sent = false;
+      const c = ZIPSIQ.orderForm || {};
+      if (c.url) {
+        try {
+          const r = await fetch(c.url, { method: "POST", keepalive: true, headers: { "Content-Type": "application/json", Accept: "application/json" },
+            body: JSON.stringify(Object.assign(c.accessKey ? { access_key: c.accessKey } : {}, fields)) });
+          sent = r.ok;
+        } catch (e) {}
+      }
+      // Not sent (no form service yet, or a network error): the thank-you page offers an email button instead.
+      try { localStorage.setItem("zq_pending", JSON.stringify({ at: Date.now(), fields, sent })); } catch (e) {}
       done.innerHTML = `<h3>Order ${ref}: taking you to secure checkout…</h3><p>You'll pay $${p.now} by card on Square's secure page. Your order is placed once payment is complete. If the page doesn't open, <a href="${pay}">continue to payment</a>.</p>`;
       done.hidden = false; btn.disabled = true; btn.innerHTML = "Opening checkout…";
       setTimeout(() => { location.href = pay; }, 700); return;

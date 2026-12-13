@@ -1,5 +1,5 @@
-// Thank-you page. Square sends the buyer here after payment. Only now is the order sent to us
-// (ZIPSIQ.orderForm in site.js), so you receive orders that have reached the end of checkout.
+// Thank-you page. Square sends the buyer here after payment. The order itself was emailed to us at "Buy now"
+// (order.js, via ZIPSIQ.orderForm); this page only shows the summary, or offers an email button if that send failed.
 document.addEventListener("DOMContentLoaded", async () => {
   const box = document.querySelector(".tqo"), status = document.querySelector(".tqs");
   let o = null;
@@ -12,20 +12,21 @@ document.addEventListener("DOMContentLoaded", async () => {
   line(`${F.Package}: ${F["ZIP codes"]}`);
   line(`We'll send it to ${F.email}.`);
 
+  // The order was emailed to us when the buyer clicked Buy now (order.js). Nothing more to send.
+  if (o.sent) {
+    localStorage.removeItem("zq_pending");
+    status.textContent = "We've received your order details. Your report arrives by email within 2 business days.";
+    return;
+  }
   const fields = Object.assign({}, F, { "Payment": "Buyer returned from Square checkout. Confirm the payment in Square before starting work." });
+  // The send at "Buy now" failed (for example a dropped connection): try once more from here.
   const c = ZIPSIQ.orderForm || {};
-  let ok = false;
   if (c.url) {
     try {
       const r = await fetch(c.url, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify(Object.assign(c.accessKey ? { access_key: c.accessKey } : {}, fields)) });
-      ok = r.ok;
+      if (r.ok) { localStorage.removeItem("zq_pending"); status.textContent = "We've received your order details. Your report arrives by email within 2 business days."; return; }
     } catch (e) {}
-  }
-  if (ok) {
-    localStorage.removeItem("zq_pending");
-    status.textContent = "We've received your order details.";
-    return;
   }
   // Could not send automatically: let the buyer send the details by email instead.
   const body = Object.entries(fields).filter(([k]) => !["subject", "from_name"].includes(k)).map(([k, v]) => `${k === "email" ? "Email" : k}: ${v}`).join("\n");
