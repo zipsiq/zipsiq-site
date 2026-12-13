@@ -1,0 +1,29 @@
+# ZipsIQ
+
+> Home health and home care market intelligence by ZIP code: referral sources, competitor market share and senior demand, built from public healthcare data. Hand-stitched data by ZIP code.
+
+ZipsIQ sells one-off PDF reports (not software or a subscription) for 1, 5 or 20 Florida ZIP codes, in Standard and Premium editions. Home health referral reports rank the physicians, hospitals and facilities that generate home health patients and show competing agencies. Home care market reports size private-pay and Medicaid demand and list the people families turn to. All figures are aggregates from public sources: Medicare (CMS), the Census Bureau, the CDC, Florida's Agency for Health Care Administration (AHCA), the Bureau of Labor Statistics, the VA and University of Florida population forecasts. No patient-level data is used.
+
+## Pages
+
+- [Home Health & Home Care Market Intelligence by ZIP](https://zipsiq.com/): Florida market intelligence by ZIP code: top referral sources, competitor market share, star ratings and senior demand. Flat-fee reports, no subscription.
+- [Home Health Referral Source & Market Share Reports](https://zipsiq.com/services.html): Referral source rankings, competitor market share and benchmarks for home health, plus home care market data, by Florida ZIP code. One-off PDF, flat fee.
+- [Free Sample Home Health & Home Care Market Reports](https://zipsiq.com/samples.html): Free sample market intelligence reports: a 5-ZIP home health report for Santa Rosa County and a 1-ZIP home care report for Niceville, Florida.
+- [Florida Home Health Market Insights & Trends](https://zipsiq.com/insights.html): Free Florida home health and home care market insights by county: top referring hospitals, 85+ growth, seniors living alone and Medicare Advantage trends.
+- [Home Health Market Data Sources & Methods](https://zipsiq.com/approach.html): How we build home health and home care market data: Medicare (CMS), Census, CDC, Florida AHCA, BLS, VA and UF forecasts, linked by ZIP code and checked.
+- [About ZipsIQ](https://zipsiq.com/about.html): ZipsIQ is built on over 25 years in healthcare and real-world data analytics, helping Florida home health and home care agencies grow referrals locally.
+- [Order a Home Health or Home Care Market Report](https://zipsiq.com/order.html): Order a ZipsIQ report for 1, 5 or 20 Florida ZIP codes. Flat fee, secure card payment, PDF delivered by email within 2 business days. No subscription.
+- [Free Home Health Market Review](https://zipsiq.com/contact.html): Book a free 30-minute market review. Send your ZIP codes and see your top referral sources and competitors from public Medicare data. Call or email us.
+- [Terms of Service for Ordering Reports](https://zipsiq.com/terms.html): The terms for ordering and using ZipsIQ referral and market reports: prices, delivery, refunds, corrections and use of the data.
+- [Privacy Policy: How We Handle Your Data](https://zipsiq.com/privacy.html): How ZipsIQ handles the contact and order details you give us. Our reports use aggregate public data only, never patient-level information.
+- [How to Find Home Health Referral Sources in Florida](https://zipsiq.com/florida-home-health-referral-sources.html): 2,398 Florida clinicians signed 115,336 Medicare home health certifications in 2024; the top 10% wrote 40%. Where referrals come from and how to focus.
+- [Florida 85+ Population Growth by County to 2035](https://zipsiq.com/florida-85-plus-population-growth-by-county.html): Florida will have 1,114,361 residents aged 85 and over by 2035, up 83% from 2025. The counties growing fastest, and where most new seniors will live.
+
+## Prices
+
+- Home health Standard: $75, $175, $499 for 1 / 5 / 20 ZIP codes (founding price)
+- Home health Premium: $99, $249, $699 for 1 / 5 / 20 ZIP codes (founding price)
+- Home care Standard: $49, $125, $349 for 1 / 5 / 20 ZIP codes (founding price)
+- Home care Premium: $75, $175, $499 for 1 / 5 / 20 ZIP codes (founding price)
+
+Contact: info@zipsiq.com, 813-919-5555
