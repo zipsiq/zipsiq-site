@@ -18,6 +18,8 @@ ZipsIQ sells one-off PDF reports (not software or a subscription) for 1, 5 or 20
 - [Privacy Policy: How We Handle Your Data](https://zipsiq.com/privacy.html): How ZipsIQ handles the contact and order details you give us. Our reports use aggregate public data only, never patient-level information.
 - [How to Find Home Health Referral Sources in Florida](https://zipsiq.com/florida-home-health-referral-sources.html): 2,398 Florida clinicians signed 115,336 Medicare home health certifications in 2024; the top 10% wrote 40%. Where referrals come from and how to focus.
 - [Florida 85+ Population Growth by County to 2035](https://zipsiq.com/florida-85-plus-population-growth-by-county.html): Florida will have 1,114,361 residents aged 85 and over by 2035, up 83% from 2025. The counties growing fastest, and where most new seniors will live.
+- [Home Care vs Home Health in Florida](https://zipsiq.com/home-care-vs-home-health-florida.html): Florida has 2,888 licensed home health agencies, 1,308 nurse registries and 3,046 companion and homemaker providers. How they differ and who pays.
+- [Florida Medicaid Long-Term Care Market by Region](https://zipsiq.com/florida-medicaid-long-term-care-market.html): 178,272 Floridians were enrolled in Medicaid long-term care as of October 31, 2026, served by 7 plans. Where enrollees are, by region and county.
 
 ## Prices
 
