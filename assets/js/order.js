@@ -39,7 +39,7 @@ document.addEventListener("DOMContentLoaded", () => {
     $(".mcn").style.display = (val("type") === "skilled" && val("ed") === "premium") ? "" : "none";
     if (!p) { out.innerHTML = '<p class="muted">Choose a report, an edition and a package to see your price.</p>'; return; }
     out.innerHTML = `<div class="li"><span>${TYPES[p.t]}</span></div>
-      <div class="li"><span>${p.ed === "premium" ? "Premium" : "Standard"} edition · ${p.n} ZIP code${p.n > 1 ? "s" : ""}</span></div>
+      <div class="li"><span>${p.ed === "premium" ? "Premium" : "Standard"} edition · ${p.n} ZIP code${p.n > 1 ? "s" : ""}${window.ZLEADS ? " · " + ZLEADS[p.ed][p.n].replace("Up", "up") : ""}</span></div>
       <div class="li tot"><span>${window.ZPRICE_LBL || "Price"}</span><span>${p.reg !== p.now ? `<s>$${p.reg.toLocaleString()}</s> ` : ""}<b>$${p.now.toLocaleString()}</b></span></div>
       <p class="muted">One-time flat fee. No subscription.${p.reg !== p.now ? ` You save $${(p.reg - p.now).toLocaleString()}.` : ""}</p>`;
   }
