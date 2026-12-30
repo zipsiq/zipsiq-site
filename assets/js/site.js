@@ -9,7 +9,7 @@ const ZIPSIQ = {
   // Where "Buy now" sends the order details (so you get the ZIP codes before the customer pays).
   // Web3Forms (free): url "https://api.web3forms.com/submit" and the access key they email you.
   // Formspree: url "https://formspree.io/f/your-form-id" and leave accessKey empty.
-  orderForm: { url: "", accessKey: "" },
+  orderForm: { url: "https://api.web3forms.com/submit", accessKey: "629ed3d4-074d-4637-a8e3-deb08a97c994" },
 
   // Square Payment Links, one per price (12 in all). Create them in Square Dashboard > Payment Links.
   // hh = home health, assisted living and rehab prices; hc = home care prices.
