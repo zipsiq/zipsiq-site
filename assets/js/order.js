@@ -1,5 +1,5 @@
 // ZipsIQ order page. Prices come from window.ZPRICES (written by build_site.py from the same list as the pricing table).
-// Buy now: keeps the order in the browser and opens the matching Square Payment Link (ZIPSIQ.payLinks).
+// Proceed with purchase: keeps the order in the browser and opens the matching Square Payment Link (ZIPSIQ.payLinks).
 // Nothing is sent to us until the buyer has paid: thanks.js sends it when Square returns them to thanks.html.
 // Without payment links, the customer emails the order and we reply with a payment link.
 
@@ -99,7 +99,7 @@ document.addEventListener("DOMContentLoaded", () => {
   drawList();
 
   const btn = $("button[type=submit]");
-  const upd = () => { const p = price(); btn.innerHTML = p ? `Buy now · $${p.now.toLocaleString()} <span class="ar">→</span>` : `Buy now <span class="ar">→</span>`; };
+  const upd = () => { const p = price(); btn.innerHTML = p ? `Proceed with purchase · $${p.now.toLocaleString()} <span class="ar">→</span>` : `Proceed with purchase <span class="ar">→</span>`; };
   f.addEventListener("change", upd); upd();
 
   // Look up the Square Payment Link: by report type ("skilled-premium-5") or by price group ("hh-premium-5", "hc-premium-5").
