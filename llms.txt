@@ -23,6 +23,7 @@ ZipsIQ sells one-off PDF reports (not software or a subscription) for 1, 5 or 20
 - [Florida Medicaid Long-Term Care Market by Region](https://zipsiq.com/florida-medicaid-long-term-care-market.html): 178,272 Floridians were enrolled in Medicaid long-term care as of October 31, 2026, served by 7 plans. Where enrollees are, by region and county.
 - [Medicare Advantage in Florida by County, 2026](https://zipsiq.com/florida-medicare-advantage-by-county.html): 60.9% of Floridians with Medicare Parts A and B are in Medicare Advantage, from 25.5% in Monroe to 80.1% in Miami-Dade. All 67 counties.
 - [Private-Pay Home Care Demand in Florida by County](https://zipsiq.com/florida-private-pay-home-care-demand-by-county.html): 1,102,855 Florida senior households have incomes of $75,000 or more. See where they are, and where seniors live alone, in all 67 counties.
+- [Florida Home Health Star Ratings by Region](https://zipsiq.com/florida-home-health-star-ratings-by-region.html): Compare Medicare star ratings for home health agencies in seven Florida regions and 17 counties, and see what separates high-rated agencies from low-rated ones.
 
 ## Prices
 
